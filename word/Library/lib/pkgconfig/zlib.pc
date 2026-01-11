@@ -1,0 +1,13 @@
+prefix=E:/word/word/Library
+exec_prefix=E:/word/word/Library
+libdir=E:/word/word/Library/lib
+sharedlibdir=E:/word/word/Library/lib
+includedir=E:/word/word/Library/include
+
+Name: zlib
+Description: zlib compression library
+Version: 1.3.1
+
+Requires:
+Libs: -L${libdir} -L${sharedlibdir} -lz
+Cflags: -I${includedir}

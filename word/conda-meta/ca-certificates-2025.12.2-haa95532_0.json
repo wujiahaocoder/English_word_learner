@@ -1,0 +1,47 @@
+{
+  "name": "ca-certificates",
+  "version": "2025.12.2",
+  "build": "haa95532_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "subdir": "win-64",
+  "fn": "ca-certificates-2025.12.2-haa95532_0.conda",
+  "md5": "bc0118f8749f2bc514a89f3c786c890c",
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/ca-certificates-2025.12.2-haa95532_0.conda",
+  "sha256": "f87069ec24ad9c681ac57bbe63045d627c529937fc3f3222c01e166d98386fce",
+  "depends": [],
+  "constrains": [],
+  "license": "MPL-2.0",
+  "timestamp": 1764713881000,
+  "size": 128415,
+  "requested_spec": "None",
+  "package_tarball_full_path": "C:\\Users\\CJSY_OIer\\miniconda3\\pkgs\\ca-certificates-2025.12.2-haa95532_0.conda",
+  "extracted_package_dir": "C:\\Users\\CJSY_OIer\\miniconda3\\pkgs\\ca-certificates-2025.12.2-haa95532_0",
+  "files": [
+    "Library/ssl/cacert.pem",
+    "Library/ssl/cert.pem"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "Library/ssl/cacert.pem",
+        "path_type": "hardlink",
+        "sha256": "f1407d974c5ed87d544bd931a278232e13925177e239fca370619aba63c757b4",
+        "size_in_bytes": 225076,
+        "sha256_in_prefix": "f1407d974c5ed87d544bd931a278232e13925177e239fca370619aba63c757b4"
+      },
+      {
+        "_path": "Library/ssl/cert.pem",
+        "path_type": "hardlink",
+        "sha256": "f1407d974c5ed87d544bd931a278232e13925177e239fca370619aba63c757b4",
+        "size_in_bytes": 225076,
+        "sha256_in_prefix": "f1407d974c5ed87d544bd931a278232e13925177e239fca370619aba63c757b4"
+      }
+    ]
+  },
+  "link": {
+    "source": "C:\\Users\\CJSY_OIer\\miniconda3\\pkgs\\ca-certificates-2025.12.2-haa95532_0",
+    "type": 1
+  }
+}
